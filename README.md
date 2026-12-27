@@ -159,11 +159,12 @@ health features.
 <!--
   CONTRIBUTION SNAKE - uncomment after running the Platane/snk GitHub Action once.
   Workflow file: .github/workflows/snake.yml  (ask Muse for the ready file)
+  -->
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Labeebkhan/Labeebkhan/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
 </div>
--->
+
 
 ---
 
