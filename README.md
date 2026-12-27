@@ -11,7 +11,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=180&section=header&text=Labeeb%20Khan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20%26%20Swift%20Developer&descAlignY=58&descSize=20" width="100%" alt="Labeeb Khan - Flutter and Swift Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=180&section=header&text=Labeeb%20Khan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Flutter%20and%20Swift%20Developer&descAlignY=58&descSize=20" width="100%" alt="Labeeb Khan - Flutter and Swift Developer" />
 
 <a href="https://github.com/Labeebkhan">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=02569B&center=true&vCenter=true&width=720&lines=Flutter+%26+Swift+Developer;I+build+iOS%2C+Android+%26+macOS+apps;50%2B+apps+shipped;Clean+Architecture+%7C+Firebase+%7C+BLoC" alt="Typing intro" />
