@@ -92,7 +92,7 @@ I help startups and agencies turn an idea (or a stuck codebase) into a clean, sc
     </td>
     <td width="50%" valign="top">
       <h3>🏥 Health &amp; Fitness App</h3>
-      <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,100:13B9FD&height=160&text=Health%20%26%20Fitness&fontSize=34&fontColor=ffffff&desc=Tracking%20%7C%20Insights%20%7C%20Premium%20UI&descSize=16&animation=fadeIn" width="100%" alt="Health app demo" />
+      <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0A66C2,100:13B9FD&height=160&text=Health%20and%20Fitness&fontSize=34&fontColor=ffffff&desc=Tracking%20%7C%20Insights%20%7C%20Premium%20UI&descSize=16&animation=fadeIn" width="100%" alt="Health app demo" />
       <p>Health tracking experience with clear data visualisation and a calm, premium interface.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
