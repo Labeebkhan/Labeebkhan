@@ -141,10 +141,9 @@ health features.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Labeebkhan&show_icons=true&hide_border=true&include_all_commits=true&title_color=02569B&icon_color=13B9FD&text_color=333333" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Labeebkhan&layout=compact&hide_border=true&langs_count=6&title_color=02569B&text_color=333333" height="165" alt="Top languages" />
+<img src="./profile/stats.svg" height="165" alt="GitHub stats" />
+<img src="./profile/top-langs.svg" height="165" alt="Top languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Labeebkhan&theme=github&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" alt="Contribution activity graph" />
 
 </div>
 
@@ -159,12 +158,11 @@ health features.
 <!--
   CONTRIBUTION SNAKE - uncomment after running the Platane/snk GitHub Action once.
   Workflow file: .github/workflows/snake.yml  (ask Muse for the ready file)
-  -->
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Labeebkhan/Labeebkhan/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
 </div>
-
+-->
 
 ---
 
